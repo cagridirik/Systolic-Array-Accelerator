@@ -1,0 +1,12 @@
+# macOS system files
+.DS_Store
+
+# Compiled simulation files
+*.vvp
+
+# Simulation waveform files
+*.vcd
+*.fst
+
+# Temporary files
+*.log
